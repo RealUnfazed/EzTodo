@@ -8,7 +8,7 @@ A simple todo list app with user authentication - my first Node.js project.
 - Password hashing with bcrypt
 - Session-based authentication (express-session)
 - Each user sees only their own todos
-- Create, read, update, and delete todo items
+- Create, read, and delete todo items
 - Data stored in MongoDB
 
 ## Setup
