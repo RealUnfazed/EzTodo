@@ -1,0 +1,24 @@
+<header>
+  <div class="logo"><%= appName %></div>
+  <div class="user-menu" onclick="toggleMenu()">
+    <% if(loggedIn) { %>
+    <div class="user-info">
+      <span class="user-name">Welcome <%= username %></span>
+      <span class="user-email"><%= email %></span>
+    </div>
+    <div class="avatar"><%= username.charAt(0) %></div>
+
+    <div class="dropdown" id="userDropdown">
+      <a href="/">My Todo</a>
+      <a href="/profile">My Profile</a>
+      <a href="" onclick="resetTasks()" class="resetdata">Reset my data</a>
+      <a href="/auth/logout" class="logout">Logout</a>
+    </div>
+    <% } else { %>
+    <div class="auth-buttons">
+      <a href="/auth" class="btn login-btn">Login</a>
+      <a href="/auth" class="btn register-btn">Register</a>
+    </div>
+    <% } %>
+  </div>
+</header>

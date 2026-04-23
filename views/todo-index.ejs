@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= appName + ' | ' + appShortDesc %></title>
+    <link href="/assets/todo/css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <%- include('partials/todo-header.ejs') %>
+    <div class="container">
+      <% if(loggedIn) { %>
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Write new task" />
+        <button class="add-btn" onclick="addTask()">Add</button>
+      </div>
+      <% } else { %>
+      <h1>You need to Login first.</h1>
+      <% } %>
+      <ul id="taskList"></ul>
+    </div>
+  </body>
+  <script src="/assets/todo/js/script.js"></script>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= appName + ' | ' + appShortDesc %></title>
+    <link href="/assets/todo/css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <%- include('partials/todo-header.ejs') %>
+    <div id="profile_wrapper">
+      <div id="profile_card">
+        <div id="profile_header">
+          <div id="profile_avatar"><%= username.charAt(0) %></div>
+          <h2 id="profile_title">My Profile</h2>
+        </div>
+
+        <div id="profile_info_list">
+          <div class="profile_item">
+            <span class="profile_label">Email:</span>
+            <span class="profile_value"><%= email %></span>
+          </div>
+          <div class="profile_item">
+            <span class="profile_label">Username:</span>
+            <span class="profile_value"><%= username %></span>
+          </div>
+          <div class="profile_item">
+            <span class="profile_label">Register Date:</span>
+            <span class="profile_value"><%= joindate %></span>
+          </div>
+        </div>
+
+        <div id="profile_actions">
+          <button
+            id="profile_todo_btn"
+            class="profile_btn profile_btn_blue"
+            onclick="location.href='/todo'"
+          >
+            My Todo List
+          </button>
+          <button
+            id="profile_reset_btn"
+            class="profile_btn profile_btn_red"
+            onclick="resetTasks()"
+          >
+            Reset My Data
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="/assets/todo/js/script.js"></script>
+</html>
